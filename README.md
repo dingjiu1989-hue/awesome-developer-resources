@@ -40,6 +40,7 @@ Proven ways developers earn money beyond their day job.
 - **[Bootstrapping a SaaS: Idea to First Paying Customer](https://dingjiu1989-hue.github.io/en/sidehustle/saas-bootstrapping-guide.html)** — Full roadmap: validation, MVP tech stack, launch strategy, pricing tiers.
 - **[How to Create & Sell Digital Products](https://dingjiu1989-hue.github.io/en/sidehustle/sell-digital-products.html)** — Code templates, ebooks, Notion kits, component libraries. Build once, sell infinitely.
 - **[Best Remote Work Platforms](https://dingjiu1989-hue.github.io/en/sidehustle/remote-work.html)** — Upwork, Toptal, Arc, and niche alternatives for freelancers.
+- **[Validate an AI image service with one menu poster (Chinese)](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-studio-poster-workflow.mdx)** — Build a customer trial, define a print-ready deliverable, and keep service costs separate from an example platform order.
 
 ---
 
